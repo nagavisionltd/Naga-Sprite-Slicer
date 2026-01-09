@@ -1,0 +1,5 @@
+{
+  "name": "SpriteSlicer AI",
+  "description": "An intelligent sprite sheet analysis tool that uses Gemini AI to detect animation frames, slice them into separate assets, and generate configuration files.",
+  "requestFramePermissions": []
+}
